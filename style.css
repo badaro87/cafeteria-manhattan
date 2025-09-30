@@ -283,25 +283,32 @@
 }
 
 /* Ajustes para telas com zoom aplicado*/
-@media (max-height: 768px) {
-    .topo img {
-        width: 70px;
-        top: 0;
-    }
+/* Tablets */
+@media (max-width: 1024px) {
+    .topo img { width: 80px; }
+    .topo div a { font-size: 0.9rem; }
+    .container-parallax1 h1 { font-size: clamp(2rem, 7vw, 5rem); }
+}
 
-    .topo div {
-        top: 30%;
-    }
+/* Celulares grandes */
+@media (max-width: 768px) {
+    .topo { flex-direction: column; height: auto; padding: 10px; }
+    .topo div { margin-top: 10px; }
+    .container-texto { padding: 50px 5%; font-size: 0.9rem; }
+    .container-parallax2 h3,
+    .container-parallax3 h3 { font-size: 1.2rem; width: 90%; }
+    .container-parallax4 iframe { height: 250px; }
+    .lista-horarios { gap: 10px; }
+}
 
-    .container-parallax4 iframe {
-        height: 300px;
-    }
-
-    .container-parallax5 h2 {
-        top: 20%;
-    }
-
-    .lista-horarios {
-        bottom: 5%;
-    }
+/* Celulares pequenos */
+@media (max-width: 480px) {
+    .topo img { width: 60px; }
+    .topo div a { font-size: 0.8rem; margin-left: 10px; }
+    .container-parallax1 h1 { font-size: clamp(1.5rem, 10vw, 4rem); }
+    .container-texto { padding: 30px 3%; font-size: 0.85rem; line-height: 1.5rem; }
+    .container-parallax2 h3,
+    .container-parallax3 h3 { font-size: 1rem; }
+    .container-parallax4 iframe { height: 200px; }
+    .lista-horarios { flex-direction: column; gap: 5px; }
 }
